@@ -1,7 +1,9 @@
-﻿using VRC.SDK3.Components.Video;
+﻿using UdonSharp;
+using VRC.SDK3.Components.Video;
 
 namespace Nomlas.TopazChat
 {
+    [UdonBehaviourSyncMode(BehaviourSyncMode.None)]
     public class VideoStatusWatcher : PlayerEventListener
     {
         public override void OnVideoEnd() => player.PlayerVideoEnd();

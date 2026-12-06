@@ -1,12 +1,13 @@
 {
   "name": "com.nomlas.topazchat",
-  "displayName": "TopazChat Player",
+  "displayName": "TopazChat Player-Nmls",
   "version": "0.3.1",
   "description": "TopazChat Player modified by nomlas",
   "changelogUrl": "https://github.com/nomlasvrc/TopazChat/releases",
   "gitDependencies": {},
   "vpmDependencies": {
-    "com.vrchat.worlds": ">=3.8.1"
+    "com.vrchat.worlds": ">=3.10.0 <4.0.0",
+    "chat.topaz.player": ">=3.4.0"
   },
   "author": {
     "name": "nomlas",

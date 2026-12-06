@@ -1,5 +1,11 @@
 {
   "dependencies": {
+    "chat.topaz.player": {
+      "version": "file:chat.topaz.player",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.nomlas.topazchat": {
       "version": "file:com.nomlas.topazchat",
       "depth": 0,
