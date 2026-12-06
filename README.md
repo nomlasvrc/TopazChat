@@ -2,6 +2,8 @@
 [**VPMに登録**](https://nomlasvrc.github.io/nomlas-package-listing/)<br>
 [booth](https://nomlas.booth.pm/items/6054043)
 
+[本家 TopazChat Player の VPM リポジトリ](https://topazchat.github.io/topazchat-player/redirect.html)も登録してから、プロジェクトに `TopazChat Player-Nmls` を追加してください。本家 TopazChat Player 3.4.0 以上と、VRChat Worlds SDK 3.10.0 以上が必要です。
+
 ### 配信方法
 ※詳しくは[本家boothページ](https://booth.pm/ja/items/1752066)にてご確認ください。
 #### 音声のみ配信する場合
