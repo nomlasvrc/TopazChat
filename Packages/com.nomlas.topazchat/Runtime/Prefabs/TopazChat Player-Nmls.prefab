@@ -2548,7 +2548,7 @@ GameObject:
   - component: {fileID: 9204666605898930672}
   - component: {fileID: 8905552291691957185}
   m_Layer: 0
-  m_Name: TopazChat Player
+  m_Name: TopazChat Player-Nmls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

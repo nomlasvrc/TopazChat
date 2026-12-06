@@ -507,7 +507,7 @@ PrefabInstance:
     - target: {fileID: 6997214717518167715, guid: a0d29622c03c88b42a916f56872d326e,
         type: 3}
       propertyPath: m_Name
-      value: TopazChat Player + Reverb Filter
+      value: TopazChat Player-Nmls + Reverb Filter
       objectReference: {fileID: 0}
     - target: {fileID: 7595944837173016742, guid: a0d29622c03c88b42a916f56872d326e,
         type: 3}
